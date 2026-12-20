@@ -1,0 +1,280 @@
+input_row_key,input_company_name,location_string,input_main_country_code,input_main_country,input_main_region,input_main_city,input_main_postcode,input_main_street,input_main_street_number
+536,TIETOEVRY TECH SERVICES NORWAY AS,"NO, Norway, Viken, Bærum, 1360, Snarøyveien, 30A",NO,Norway,Viken,Bærum,1360,Snarøyveien,30A
+403,DATA SCANNING A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2300, Hedegaardsvej, 88",DK,Denmark,Capital Region Of Denmark,Copenhagen,2300,Hedegaardsvej,88
+174,ERICSSON DANMARK A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2300, Ørestads Boulevard, 108",DK,Denmark,Capital Region Of Denmark,Copenhagen,2300,Ørestads Boulevard,108
+379,ON THE SPOT A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2300, Strandlodsvej, 6A",DK,Denmark,Capital Region Of Denmark,Copenhagen,2300,Strandlodsvej,6A
+547,TRUSTZONE A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2300, Islands Brygge, 41",DK,Denmark,Capital Region Of Denmark,Copenhagen,2300,Islands Brygge,41
+549,TT-NETVAERKET P/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2300, Amager Strandvej, 60",DK,Denmark,Capital Region Of Denmark,Copenhagen,2300,Amager Strandvej,60
+53,Atea A/S,"DK, Denmark, Capital Region Of Denmark, Ballerup, 2750, Lautrupvang, 6",DK,Denmark,Capital Region Of Denmark,Ballerup,2750,Lautrupvang,6
+295,KMD Venture A/S,"DK, Denmark, Capital Region Of Denmark, Ballerup, 2750, Lautrupparken, 40",DK,Denmark,Capital Region Of Denmark,Ballerup,2750,Lautrupparken,40
+442,SCHNEIDER ELECTRIC DANMARK A/S,"DK, Denmark, Capital Region Of Denmark, Ballerup, 2750, Baltorpbakken, 14",DK,Denmark,Capital Region Of Denmark,Ballerup,2750,Baltorpbakken,14
+86,CBRE Teknisk Servicepartner A/S,"DK, Denmark, North Denmark Region, Aalborg, 9000, Blytækkervej, 3",DK,Denmark,North Denmark Region,Aalborg,9000,Blytækkervej,3
+134,"DELTA EJENDOM, AALBORG A/S","DK, Denmark, North Denmark Region, Aalborg Municipality, 9000, Skibbrogade, 3 3",DK,Denmark,North Denmark Region,Aalborg Municipality,9000,Skibbrogade,3 3
+275,ISS GLOBAL A/S,"DK, Denmark, Capital Region Of Denmark, Gladsaxe Municipality, 2860, Buddingevej, 197",DK,Denmark,Capital Region Of Denmark,Gladsaxe Municipality,2860,Buddingevej,197
+426,Rezponz A/S,"DK, Denmark, North Denmark Region, Aalborg, 9000, Kristinevej, 2",DK,Denmark,North Denmark Region,Aalborg,9000,Kristinevej,2
+508,TELENOR SHARED SERVICES DENMARK A/S,"DK, Denmark, North Denmark Region, Aalborg, 9000, Skelagervej, 9",DK,Denmark,North Denmark Region,Aalborg,9000,Skelagervej,9
+51,"Ascio Technologies, Corp. Danmark - Filial af Ascio Technologies Corp. Canada","DK, Denmark, Capital Region Of Denmark, Gentofte Municipality, 2900, Tuborg Boulevard, 3",DK,Denmark,Capital Region Of Denmark,Gentofte Municipality,2900,Tuborg Boulevard,3
+58,AV CENTER AALBORG ApS,"DK, Denmark, North Denmark Region, Nørresundby, 9400, Stenholm, 1",DK,Denmark,North Denmark Region,Nørresundby,9400,Stenholm,1
+65,BASICO P/S,"DK, Denmark, Capital Region Of Denmark, Gentofte Municipality, 2900, Philip Heymans Alle, 3 5",DK,Denmark,Capital Region Of Denmark,Gentofte Municipality,2900,Philip Heymans Alle,3 5
+145,"DET NORSKE VERITAS, BUSINESS ASSURANCE, DANMARK A/S","DK, Denmark, Capital Region Of Denmark, Gentofte Municipality, 2900, Tuborg Parkvej, 8 2",DK,Denmark,Capital Region Of Denmark,Gentofte Municipality,2900,Tuborg Parkvej,8 2
+226,Hewlett-Packard (Thailand) Ltd.,"TH, Thailand, Bangkok, Bangkok, 10500, Soi Charoen Krung 32",TH,Thailand,Bangkok,Bangkok,10500,Soi Charoen Krung 32,
+315,Mapspeople A/S,"DK, Denmark, North Denmark Region, Nørresundby, 9400, Stigsborgvej, 60",DK,Denmark,North Denmark Region,Nørresundby,9400,Stigsborgvej,60
+489,Systemteknik af 2021 A/S,"DK, Denmark, North Denmark Region, Nørresundby, 9400, Sundsholmen, 3",DK,Denmark,North Denmark Region,Nørresundby,9400,Sundsholmen,3
+278,AEON DANMARK A/S,"DK, Denmark, Region Of Southern Denmark, Vejle, 7100, Dianavej, 13",DK,Denmark,Region Of Southern Denmark,Vejle,7100,Dianavej,13
+81,BUNDGAARD KOLETEKNIK. VEJLE A/S,"DK, Denmark, Region Of Southern Denmark, Vejle, 7100, Sadelmagervej, 19",DK,Denmark,Region Of Southern Denmark,Vejle,7100,Sadelmagervej,19
+171,Ericsson (Thailand) Limited,"TH, Thailand, Bangkok, Chatuchak, 10900, Vibhavadi Rangsit Road, 2200",TH,Thailand,Bangkok,Chatuchak,10900,Vibhavadi Rangsit Road,2200
+189,Falck Danmark A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2450, Sydhavnsgade, 18",DK,Denmark,Capital Region Of Denmark,Copenhagen,2450,Sydhavnsgade,18
+193,Fibrecomm Network (M) Sdn. Bhd.,"MY, Malaysia, Kuala Lumpur, Kuala Lumpur, 59200, Jalan Pantai Baharu",MY,Malaysia,Kuala Lumpur,Kuala Lumpur,59200,Jalan Pantai Baharu,
+224,HETEK A/S,"DK, Denmark, Region Of Southern Denmark, Vejle, 7100, Niels Finsensvej, 9",DK,Denmark,Region Of Southern Denmark,Vejle,7100,Niels Finsensvej,9
+387,OROGENIC ApS,"DK, Denmark, Region Of Southern Denmark, Vejle, 7100, Stiftsvej, 9",DK,Denmark,Region Of Southern Denmark,Vejle,7100,Stiftsvej,9
+513,TELENOR DANMARK HOLDING A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2450, Frederikskaj, 8",DK,Denmark,Capital Region Of Denmark,Copenhagen,2450,Frederikskaj,8
+269,ADVIS A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2500, Kirsten Walthers Vej, 7",DK,Denmark,Capital Region Of Denmark,Copenhagen,2500,Kirsten Walthers Vej,7
+47,Apple South Asia (Thailand) Co Ltd,"TH, Thailand, Bangkok, Bangkok, 10330, Rama I Road",TH,Thailand,Bangkok,Bangkok,10330,Rama I Road,
+77,Bording Danmark A/S,"DK, Denmark, Capital Region Of Denmark, Glostrup, 2600, Ejby Industrivej, 91",DK,Denmark,Capital Region Of Denmark,Glostrup,2600,Ejby Industrivej,91
+430,BRINTH & HILLERUP A/S,"DK, Denmark, Central Denmark Region, Aarhus, 8000, Mariane Thomsens Gade, 2E",DK,Denmark,Central Denmark Region,Aarhus,8000,Mariane Thomsens Gade,2E
+96,CISCO NORWAY AS,"NO, Norway, Viken, Bærum, 1366, Philip Pedersens Vei, 1",NO,Norway,Viken,Bærum,1366,Philip Pedersens Vei,1
+106,CONSCIA DANMARK A/S,"DK, Denmark, Capital Region Of Denmark, Glostrup, 2605, Kirkebjerg Parkvej, 9",DK,Denmark,Capital Region Of Denmark,Glostrup,2605,Kirkebjerg Parkvej,9
+121,DANSK SUNDHEDSSIKRING KOMPLEMENTARSELSKAB ApS,"DK, Denmark, Capital Region Of Denmark, Herlev, 2730, Marielundvej, 43B",DK,Denmark,Capital Region Of Denmark,Herlev,2730,Marielundvej,43B
+164,ELGIGANTEN GROSSIST A/S,"DK, Denmark, Capital Region Of Denmark, Glostrup, 2600, Hovedvejen, 169 173",DK,Denmark,Capital Region Of Denmark,Glostrup,2600,Hovedvejen,169 173
+165,ELTEL NETWORKS CONNECT A/S,"DK, Denmark, Capital Region Of Denmark, Herlev, 2730, Hørkær, 3",DK,Denmark,Capital Region Of Denmark,Herlev,2730,Hørkær,3
+232,HOLDSPORT.DK ApS,"DK, Denmark, Central Denmark Region, Aarhus, 8000, Graven, 3B",DK,Denmark,Central Denmark Region,Aarhus,8000,Graven,3B
+245,HUAWEI TECHNOLOGIES PAKISTAN (PRIVATE) LIMITED,"PK, Pakistan, Islamabad Capital Territory, Islamabad, 44000, Jinnah Avenue",PK,Pakistan,Islamabad Capital Territory,Islamabad,44000,Jinnah Avenue,
+252,Hydro Energi AS,"NO, Norway, Oslo, Oslo, 283, Drammensveien, 264",NO,Norway,Oslo,Oslo,283,Drammensveien,264
+256,"IKANO BANK, FILIAL AF IKANO BANK AB (PUBL), SVERIGE","DK, Denmark, Capital Region Of Denmark, Glostrup, 2600, Stationsparken, 24",DK,Denmark,Capital Region Of Denmark,Glostrup,2600,Stationsparken,24
+281,JOB-INDEX A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2500, Carl Jacobsens Vej, 31",DK,Denmark,Capital Region Of Denmark,Copenhagen,2500,Carl Jacobsens Vej,31
+292,KINNARPS A/S,"DK, Denmark, Capital Region Of Denmark, Brøndby, 2605, Roskildevej, 522",DK,Denmark,Capital Region Of Denmark,Brøndby,2605,Roskildevej,522
+304,LEASE PLAN FINANS A/S,"DK, Denmark, Capital Region Of Denmark, Brøndby, 2605, Midtager, 20",DK,Denmark,Capital Region Of Denmark,Brøndby,2605,Midtager,20
+354,NOITSO A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2500, Krumtappen, 4",DK,Denmark,Capital Region Of Denmark,Copenhagen,2500,Krumtappen,4
+390,"Paco Casa Co.,Ltd.","TH, Thailand, Bangkok, Bang Kapi District, 10310, Soi Ramkhamhaeng 24 Yaek 28, 506/20",TH,Thailand,Bangkok,Bang Kapi District,10310,Soi Ramkhamhaeng 24 Yaek 28,506/20
+424,RETAIL FOCUS A/S,"DK, Denmark, Capital Region Of Denmark, Kongens Lyngby, 2800, Gammel Lundtoftevej, 1e 2",DK,Denmark,Capital Region Of Denmark,Kongens Lyngby,2800,Gammel Lundtoftevej,1e 2
+115,Searcher ApS,"DK, Denmark, Central Denmark Region, Aarhus Municipality, 8000, 20, 7",DK,Denmark,Central Denmark Region,Aarhus Municipality,8000,20,7
+461,SKYCALL AS,"NO, Norway, Viken, Bærum, 1366, Strandveien, 13",NO,Norway,Viken,Bærum,1366,Strandveien,13
+468,"SoftwareONE Co., Ltd.","TH, Thailand, Bangkok, Pathum Wan, 10330, Witthayu Road, 1402",TH,Thailand,Bangkok,Pathum Wan,10330,Witthayu Road,1402
+518,TELENOR LDI COMMUNICATIONS (PVT.) LIMITED,"PK, Pakistan, Islamabad Capital Territory, Islamabad, 44000, Markaz Road",PK,Pakistan,Islamabad Capital Territory,Islamabad,44000,Markaz Road,
+546,True Move H Universal Communication Co Ltd,"TH, Thailand, Bangkok, Bangkok, 10310, Ratchadaphisek Road, 18",TH,Thailand,Bangkok,Bangkok,10310,Ratchadaphisek Road,18
+580,ZALARIS HR SERVICES DANMARK A/S,"DK, Denmark, Capital Region Of Denmark, Høje-Taastrup Municipality, 2630, Høje Taastrup Vej, 1 h",DK,Denmark,Capital Region Of Denmark,Høje-Taastrup Municipality,2630,Høje Taastrup Vej,1 h
+1,2OPERATE A/S,"DK, Denmark, North Denmark Region, Aalborg, 9220, Niels Jernes Vej, 10",DK,Denmark,North Denmark Region,Aalborg,9220,Niels Jernes Vej,10
+11,Accutics ApS,"DK, Denmark, Region Of Southern Denmark, Odense, 5250, Dalumvej, 16",DK,Denmark,Region Of Southern Denmark,Odense,5250,Dalumvej,16
+25,AIG EUROPE S.A. NUF,"NO, Norway, Oslo, Oslo, 160, Rosenkrantz’ Gate, 22",NO,Norway,Oslo,Oslo,160,Rosenkrantz’ Gate,22
+42,AON NORWAY AS,"NO, Norway, Oslo, Oslo, 161, Stortingsgata, 6",NO,Norway,Oslo,Oslo,161,Stortingsgata,6
+46,Apple Malaysia Sdn. Bhd.,"MY, Malaysia, Kuala Lumpur, Kuala Lumpur, 50470, Jalan Stesen Sentral, 2",MY,Malaysia,Kuala Lumpur,Kuala Lumpur,50470,Jalan Stesen Sentral,2
+48,ARELION NORWAY AS,"NO, Norway, Oslo, Oslo, 277, Drammensveien",NO,Norway,Oslo,Oslo,277,Drammensveien,
+62,Axteq ApS,"DK, Denmark, Region Zealand, Greve Strand, 2670, Nimbusvej, 1B",DK,Denmark,Region Zealand,Greve Strand,2670,Nimbusvej,1B
+63,Az-Technology Sdn. Bhd.,"MY, Malaysia, Selangor, Petaling Jaya, 47301, Jalan PJU 1A/41B, 97",MY,Malaysia,Selangor,Petaling Jaya,47301,Jalan PJU 1A/41B,97
+99,Comba Technologies Sdn. Bhd.,"MY, Malaysia, Selangor, Subang Jaya, 47650, Jalan USJ 25/1B",MY,Malaysia,Selangor,Subang Jaya,47650,Jalan USJ 25/1B,
+101,Comengineering Sdn. Bhd.,"MY, Malaysia, Selangor, Subang Jaya, 47650, Jalan Putra Mahkota 7/7B, 5-2",MY,Malaysia,Selangor,Subang Jaya,47650,Jalan Putra Mahkota 7/7B,5-2
+108,CORPORATE COMMUNICATIONS AS,"NO, Norway, Oslo, Oslo, 252, Fru Kroghs Brygge, 2",NO,Norway,Oslo,Oslo,252,Fru Kroghs Brygge,2
+194,DANSK HALON TEKNIK ApS,"DK, Denmark, Capital Region Of Denmark, Hillerød, 3400, Vølundsvej, 17",DK,Denmark,Capital Region Of Denmark,Hillerød,3400,Vølundsvej,17
+141,Digi Telecommunications Sdn. Bhd.,"MY, Malaysia, Selangor, Petaling Jaya, 46200, Jalan Professor Khoo Kay Kim",MY,Malaysia,Selangor,Petaling Jaya,46200,Jalan Professor Khoo Kay Kim,
+161,EGENCIA NORWAY AS,"NO, Norway, Oslo, Oslo, 160, Tordenskiolds Gate, 8",NO,Norway,Oslo,Oslo,160,Tordenskiolds Gate,8
+168,ENERGI HOBRO TELE A/S,"DK, Denmark, Central Denmark Region, Silkeborg, 8600, Tietgensvej, 4",DK,Denmark,Central Denmark Region,Silkeborg,8600,Tietgensvej,4
+166,Energy Cool ApS,"DK, Denmark, Region Of Southern Denmark, Fredericia Municipality, 7000, Snaremosevej, 188A",DK,Denmark,Region Of Southern Denmark,Fredericia Municipality,7000,Snaremosevej,188A
+179,EUTELSAT S.A.,"FR, France, Ile-de-France, Paris, 75015, Rue Balard",FR,France,Ile-de-France,Paris,75015,Rue Balard,
+182,EWORK GROUP NORWAY AS,"NO, Norway, Oslo, Oslo, 158, Akersgata, 16",NO,Norway,Oslo,Oslo,158,Akersgata,16
+198,GARTNER NORGE AS,"NO, Norway, Oslo, Oslo, 277, Karenslyst Allé, 57",NO,Norway,Oslo,Oslo,277,Karenslyst Allé,57
+212,Grassfish Denmark ApS,"DK, Denmark, Central Denmark Region, Aarhus Municipality, 8260, Fabrikvej, 11b",DK,Denmark,Central Denmark Region,Aarhus Municipality,8260,Fabrikvej,11b
+213,Green Packet Berhad,"MY, Malaysia, Selangor, Petaling Jaya, 47301, Jalan SS 7/26A",MY,Malaysia,Selangor,Petaling Jaya,47301,Jalan SS 7/26A,
+276,ITECTRA A/S,"DK, Denmark, North Denmark Region, Aalborg Municipality, 9200, Sofiendalsvej, 85",DK,Denmark,North Denmark Region,Aalborg Municipality,9200,Sofiendalsvej,85
+317,JLT Denmark A/S,"DK, Denmark, Capital Region Of Denmark, Lyngby-Taarbæk Municipality, 2830, Teknikerbyen",DK,Denmark,Capital Region Of Denmark,Lyngby-Taarbæk Municipality,2830,Teknikerbyen,
+294,KM TELECOM DANMARK A/S,"DK, Denmark, Region Of Southern Denmark, Fredericia Municipality, 7000, Navervej, 12",DK,Denmark,Region Of Southern Denmark,Fredericia Municipality,7000,Navervej,12
+564,MV-NORDIC A/S,"DK, Denmark, Region Of Southern Denmark, Odense Kommune, 5000, Edisonsvej, 4",DK,Denmark,Region Of Southern Denmark,Odense Kommune,5000,Edisonsvej,4
+349,NETIC A/S,"DK, Denmark, North Denmark Region, Aalborg, 9220, Alfred Nobels Vej, 25",DK,Denmark,North Denmark Region,Aalborg,9220,Alfred Nobels Vej,25
+56,NP Investment A/S,"DK, Denmark, Capital Region Of Denmark, Hillerød, 3400, Kongens Vænge, 8",DK,Denmark,Capital Region Of Denmark,Hillerød,3400,Kongens Vænge,8
+395,PING IT A/S,"DK, Denmark, North Denmark Region, Aalborg Municipality, 9200, Vandmanden, 24",DK,Denmark,North Denmark Region,Aalborg Municipality,9200,Vandmanden,24
+396,Playable ApS,"DK, Denmark, Central Denmark Region, Aarhus, 8200, Tueager, 1",DK,Denmark,Central Denmark Region,Aarhus,8200,Tueager,1
+440,SAS INSTITUTE AS,"NO, Norway, Oslo, Oslo, 256, Parkveien, 55",NO,Norway,Oslo,Oslo,256,Parkveien,55
+455,Sievo Oy,"FI, Finland, Uusimaa, Helsinki, 100, Mikonkatu, 15 a",FI,Finland,Uusimaa,Helsinki,100,Mikonkatu,15 a
+481,STORM COMMUNICATIONS AS,"NO, Norway, Oslo, Oslo, 256, Inkognitogata, 33A",NO,Norway,Oslo,Oslo,256,Inkognitogata,33A
+504,Tech Mahindra Ict Services (Malaysia) Sdn. Bhd.,"MY, Malaysia, Selangor, Cyberjaya, 63000, Persiaran APEC, lot 12122",MY,Malaysia,Selangor,Cyberjaya,63000,Persiaran APEC,lot 12122
+528,TELETEAMET A/S,"DK, Denmark, Region Of Southern Denmark, Odense Kommune, 5250, Holkebjergvej, 56a",DK,Denmark,Region Of Southern Denmark,Odense Kommune,5250,Holkebjergvej,56a
+530,Textilia Group A/S,"DK, Denmark, Capital Region Of Denmark, Egedal Municipality, 2765, Kongebakken, 1",DK,Denmark,Capital Region Of Denmark,Egedal Municipality,2765,Kongebakken,1
+541,TPM DATA ApS,"DK, Denmark, Capital Region Of Denmark, Smørumnedre, 2765, Rendebæksvej, 19",DK,Denmark,Capital Region Of Denmark,Smørumnedre,2765,Rendebæksvej,19
+545,Trifork A/S,"DK, Denmark, Central Denmark Region, Aarhus, 8200, Dyssen, 1",DK,Denmark,Central Denmark Region,Aarhus,8200,Dyssen,1
+555,Ur Consult ApS,"DK, Denmark, Capital Region Of Denmark, Kongens Lyngby, 2830, Olesvej, 8",DK,Denmark,Capital Region Of Denmark,Kongens Lyngby,2830,Olesvej,8
+3,3 STEP IT AS,"NO, Norway, Oslo, Oslo, 167, Wergelandsveien, 7",NO,Norway,Oslo,Oslo,167,Wergelandsveien,7
+5,"3DEGREES GROUP, INC.","US, United States, California, San Francisco, 94104, Montgomery Street, 235",US,United States,California,San Francisco,94104,Montgomery Street,235
+6,3Step IT Group Oy,"FI, Finland, Uusimaa, Helsinki, 180, Mechelininkatu, 1a",FI,Finland,Uusimaa,Helsinki,180,Mechelininkatu,1a
+14,ADAPT A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1411, Langebrogade, 6A",DK,Denmark,Capital Region Of Denmark,Copenhagen,1411,Langebrogade,6A
+18,ADVANCED DIGITAL BROADCAST SA,"CH, Switzerland, Geneva, Bellevue, 1293, Route De Lausanne, 319",CH,Switzerland,Geneva,Bellevue,1293,Route De Lausanne,319
+22,AFFIRMED NETWORKS INC,"US, United States, Massachusetts, Acton, 1720, Nagog Park, 35",US,United States,Massachusetts,Acton,1720,Nagog Park,35
+27,ALLEN OVERY SHEARMAN STERLING LLP,"GB, United Kingdom, England, London, E1 6AD, Bishops Square",GB,United Kingdom,England,London,E1 6AD,Bishops Square,
+29,"AMAZON WEB SERVICES, INC.","US, United States, Washington, Seattle, 98109, Terry Avenue North, 410",US,United States,Washington,Seattle,98109,Terry Avenue North,410
+37,ANDCO A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1304, Adelgade, 12",DK,Denmark,Capital Region Of Denmark,Copenhagen,1304,Adelgade,12
+43,APPDYNAMICS UK LTD,"GB, United Kingdom, England, London, SE1 3TQ, Bermondsey Street, 194-204",GB,United Kingdom,England,London,SE1 3TQ,Bermondsey Street,194-204
+49,Arelion AB,"SE, Sweden, Stockholm County, Stockholm, 114 33, Lidingövägen",SE,Sweden,Stockholm County,Stockholm,114 33,Lidingövägen,
+50,ARY COMMUNICATIONS LIMITED,"PK, Pakistan, Sindh, Karachi, 75530, Abdullah Haroon Road",PK,Pakistan,Sindh,Karachi,75530,Abdullah Haroon Road,
+54,ATEA AS,"NO, Norway, Oslo, Oslo, 579, Karvesvingen, 5",NO,Norway,Oslo,Oslo,579,Karvesvingen,5
+57,ATREBO SL,"ES, Spain, Andalusia, Guillena, 41219, Carretera Gijón A Puerto De Sevilla, 9",ES,Spain,Andalusia,Guillena,41219,Carretera Gijón A Puerto De Sevilla,9
+64,BAE SYSTEMS APPLIED INTELLIGENCE (INTERNATIONAL) LIMITED,"GB, United Kingdom, England, Guildford, GU2 7RQ, Priestley Road, 170",GB,United Kingdom,England,Guildford,GU2 7RQ,Priestley Road,170
+69,BCD N.V.,"NL, Netherlands, Utrecht, Utrecht, 3526 KS, Europalaan, 300",NL,Netherlands,Utrecht,Utrecht,3526 KS,Europalaan,300
+68,BCD TRAVEL ASIA PACIFIC PTE. LTD.,"SG, Singapore, Central, Singapore, 69046, McCallum Street, 20",SG,Singapore,Central,Singapore,69046,McCallum Street,20
+70,BEAT A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2720, Klingseyvej, 15B",DK,Denmark,Capital Region Of Denmark,Copenhagen,2720,Klingseyvej,15B
+73,Binkies Holding B.V.,"NL, Netherlands, South Holland, The Hague, 2491 AC, Oude Middenweg, 31",NL,Netherlands,South Holland,The Hague,2491 AC,Oude Middenweg,31
+118,BONNIER BUSINESS PRESS A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1116, Møntergade, 19",DK,Denmark,Capital Region Of Denmark,Copenhagen,1116,Møntergade,19
+76,BOOST AI AS,"NO, Norway, Rogaland, Sandnes, 4313, Grenseveien, 21",NO,Norway,Rogaland,Sandnes,4313,Grenseveien,21
+82,Bynder Holding B.V.,"NL, Netherlands, North Holland, Amsterdam, 1017 MB, Max Euweplein, 46",NL,Netherlands,North Holland,Amsterdam,1017 MB,Max Euweplein,46
+85,CBRE AS,"NO, Norway, Oslo, Oslo, 250, Bryggegata, 9",NO,Norway,Oslo,Oslo,250,Bryggegata,9
+87,CELLUSYS LIMITED,"IE, Ireland, Leinster, Dublin 1, D01 NH93, Bachelors Walk, 7",IE,Ireland,Leinster,Dublin 1,D01 NH93,Bachelors Walk,7
+91,CHINA UNICOM (SINGAPORE) OPERATIONS PTE. LTD.,"SG, Singapore, Central, Singapore, 38988, Temasek Boulevard, 8",SG,Singapore,Central,Singapore,38988,Temasek Boulevard,8
+94,CIENA LIMITED,"GB, United Kingdom, England, London, EC2A 3NG, Curtain Road, 20",GB,United Kingdom,England,London,EC2A 3NG,Curtain Road,20
+95,CISCO INTERNATIONAL LIMITED,"GB, United Kingdom, England, Feltham, TW14 8HA, New Square, 9-11",GB,United Kingdom,England,Feltham,TW14 8HA,New Square,9-11
+97,CITERO AS,"NO, Norway, Trøndelag, Trondheim, 7014, Nedre Bakklandet, 58C",NO,Norway,Trøndelag,Trondheim,7014,Nedre Bakklandet,58C
+98,"CLOUDERA, INC.","US, United States, California, Santa Clara, 95054, Great America Parkway, 5470",US,United States,California,Santa Clara,95054,Great America Parkway,5470
+103,CommScope Technologies AG,"CH, Switzerland, Zurich, Zurich, 8001, Talstrasse, 80",CH,Switzerland,Zurich,Zurich,8001,Talstrasse,80
+105,COMVIVA TECHNOLOGIES LIMITED,"IN, India, Haryana, Gurugram, 122102, Golf Course Extension Road",IN,India,Haryana,Gurugram,122102,Golf Course Extension Road,
+107,CONTROL RISKS GROUP LIMITED,"GB, United Kingdom, England, London, SE1 2QG, Cottons Lane",GB,United Kingdom,England,London,SE1 2QG,Cottons Lane,
+109,"COUPA SOFTWARE, INC.","US, United States, California, San Mateo, 94402, South Grant Street, 1855",US,United States,California,San Mateo,94402,South Grant Street,1855
+110,"COURSERA, INC.","US, United States, California, Mountain View, 94041, East Evelyn Avenue, 381",US,United States,California,Mountain View,94041,East Evelyn Avenue,381
+112,CRAYON AS,"NO, Norway, Oslo, Oslo, 484, Gullhaug Torg, 5",NO,Norway,Oslo,Oslo,484,Gullhaug Torg,5
+114,"CROWDSTRIKE SERVICES, INC.","US, United States, California, Sunnyvale, 94086, Mathilda Place, 150",US,United States,California,Sunnyvale,94086,Mathilda Place,150
+123,Dantec Nordics ApS,"DK, Denmark, Region Of Southern Denmark, Aabenraa Municipality, 6330, Thorsvej, 6",DK,Denmark,Region Of Southern Denmark,Aabenraa Municipality,6330,Thorsvej,6
+126,DELFI TECHNOLOGIES A/S,"DK, Denmark, Region Zealand, Køge, 4600, Galoche Alle, 1",DK,Denmark,Region Zealand,Køge,4600,Galoche Alle,1
+132,Deloitte Consulting (Sea) Sdn. Bhd.,"MY, Malaysia, Kuala Lumpur, Kuala Lumpur, 60000, Jalan Wan Kadir, 10-12",MY,Malaysia,Kuala Lumpur,Kuala Lumpur,60000,Jalan Wan Kadir,10-12
+136,DELTA ELECTRONICS INT'L (SINGAPORE) PTE. LTD.,"SG, Singapore, Central, Singapore, 339213, Kallang Junction, 17",SG,Singapore,Central,Singapore,339213,Kallang Junction,17
+137,DHL EXPRESS (SINGAPORE) PTE. LTD.,"SG, Singapore, Central, Singapore, 18989, Marina Boulevard, 1",SG,Singapore,Central,Singapore,18989,Marina Boulevard,1
+142,DK HOSTMASTER A/S,"DK, Denmark, North Denmark Region, Aalborg Municipality, 9430, Thisted Landevej, 108",DK,Denmark,North Denmark Region,Aalborg Municipality,9430,Thisted Landevej,108
+408,DRAKA NORSK KABEL AS,"NO, Norway, Viken, Drammen, 3013, Kjerraten, 16",NO,Norway,Viken,Drammen,3013,Kjerraten,16
+150,Dynamic-Telecommunication Sdn. Bhd.,"MY, Malaysia, Johor, Ulu Tiram, 81800, Jalan Cantik, 50 & 50a",MY,Malaysia,Johor,Ulu Tiram,81800,Jalan Cantik,50 & 50a
+151,EASTCOMPEACE (SINGAPORE) PTE. LTD.,"SG, Singapore, Central, Singapore, 560501, Ang Mo Kio Avenue 5, 7030",SG,Singapore,Central,Singapore,560501,Ang Mo Kio Avenue 5,7030
+154,Ecapacity A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1577, Bernstorffsgade, 21",DK,Denmark,Capital Region Of Denmark,Copenhagen,1577,Bernstorffsgade,21
+159,Egencia Denmark A/S,"DK, Denmark, Capital Region Of Denmark, Elsinore, 3000, 19, 19",DK,Denmark,Capital Region Of Denmark,Elsinore,3000,19,19
+162,Egencia Sweden AB,"SE, Sweden, Stockholm County, Stockholm, 117 43, Fredsborgsgatan, 24",SE,Sweden,Stockholm County,Stockholm,117 43,Fredsborgsgatan,24
+175,ERNST & YOUNG LLP,"SG, Singapore, Central, Singapore, 48583, Raffles Quay, 1",SG,Singapore,Central,Singapore,48583,Raffles Quay,1
+177,ERP DENMARK ApS,"DK, Denmark, Region Of Southern Denmark, Nyborg, 5800, Lindholm Havnevej, 31 2",DK,Denmark,Region Of Southern Denmark,Nyborg,5800,Lindholm Havnevej,31 2
+180,Ework Group AB (Publ),"SE, Sweden, Stockholm County, Stockholm, 111 21, Mäster Samuelsgatan, 60",SE,Sweden,Stockholm County,Stockholm,111 21,Mäster Samuelsgatan,60
+181,EWORK NORDIC ApS,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1609, Axeltorv, 2F",DK,Denmark,Capital Region Of Denmark,Copenhagen,1609,Axeltorv,2F
+183,EXFO Ltd.,"FI, Finland, North Ostrobothnia, Oulu, 90570, Elektroniikkatie, 2 A",FI,Finland,North Ostrobothnia,Oulu,90570,Elektroniikkatie,2 A
+184,EXIDE TECHNOLOGIES AS,"NO, Norway, Viken, Ullensaker, 2040, Dyrskuevegen, 3",NO,Norway,Viken,Ullensaker,2040,Dyrskuevegen,3
+186,Extenda Retail AS Avd Oslo,"NO, Norway, Vestfold Og Telemark, Tønsberg, 3157, Wirgenes Vei, 19",NO,Norway,Vestfold Og Telemark,Tønsberg,3157,Wirgenes Vei,19
+187,F5 NETWORKS LIMITED,"GB, United Kingdom, England, Chertsey, KT16 8AP, London Street, 43-47",GB,United Kingdom,England,Chertsey,KT16 8AP,London Street,43-47
+190,Fastbridge Malaysia Sdn Bhd,"MY, Malaysia, Selangor, Petaling Jaya, 46100, Jalan 51A/223",MY,Malaysia,Selangor,Petaling Jaya,46100,Jalan 51A/223,
+191,Favro Holding AB,"SE, Sweden, Uppsala County, Uppsala, 753 10, Drottninggatan, 2",SE,Sweden,Uppsala County,Uppsala,753 10,Drottninggatan,2
+192,Fiberail Sdn. Bhd.,"MY, Malaysia, Kuala Lumpur, Kuala Lumpur, 58100, Jalan 1/109F",MY,Malaysia,Kuala Lumpur,Kuala Lumpur,58100,Jalan 1/109F,
+199,GBT TRAVEL SERVICES UK LIMITED,"GB, United Kingdom, England, London, E14 5HU, Churchill Place, 5",GB,United Kingdom,England,London,E14 5HU,Churchill Place,5
+533,GEMALTO NORGE AS,"NO, Norway, Oslo, Oslo, 377, Hoffsveien, 70C",NO,Norway,Oslo,Oslo,377,Hoffsveien,70C
+202,GINTEL AS,"NO, Norway, Trøndelag, Trondheim, 7052, Otto Nielsens Veg, 12",NO,Norway,Trøndelag,Trondheim,7052,Otto Nielsens Veg,12
+204,Glory Fashions Ltd.,"BD, Bangladesh, Dhaka Division, Dhaka, 2467, New Airport Road",BD,Bangladesh,Dhaka Division,Dhaka,2467,New Airport Road,
+205,Goecker Service A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 2400, Svanevej, 24",DK,Denmark,Capital Region Of Denmark,Copenhagen,2400,Svanevej,24
+207,Google Asia Pacific Pte. Ltd.,"SG, Singapore, Central, Singapore, 18981, Marina View, 8",SG,Singapore,Central,Singapore,18981,Marina View,8
+210,GOOGLE IRELAND LIMITED,"IE, Ireland, Leinster, Dublin 4, D04 R674, Barrow Street",IE,Ireland,Leinster,Dublin 4,D04 R674,Barrow Street,
+214,GreenMind A/S,"DK, Denmark, Capital Region Of Denmark, Gladsaxe Municipality, 2880, Brudelysvej, 23",DK,Denmark,Capital Region Of Denmark,Gladsaxe Municipality,2880,Brudelysvej,23
+223,HEST AGENTUR AS,"NO, Norway, Oslo, Oslo, 461, Maridalsveien, 87B",NO,Norway,Oslo,Oslo,461,Maridalsveien,87B
+231,"HIGH TOUCH, INC.","US, United States, California, Los Angeles, 90064, West Pico Boulevard, 10917",US,United States,California,Los Angeles,90064,West Pico Boulevard,10917
+237,Hp Pps Sales Sdn. Bhd.,"MY, Malaysia, Kuala Lumpur, Kuala Lumpur, 50490, Jalan Gelenggang",MY,Malaysia,Kuala Lumpur,Kuala Lumpur,50490,Jalan Gelenggang,
+248,Huber+Suhner AG,"CH, Switzerland, Appenzell Ausserrhoden, Herisau, 9100, Degersheimerstrasse, 14",CH,Switzerland,Appenzell Ausserrhoden,Herisau,9100,Degersheimerstrasse,14
+249,HUBER+SUHNER ELECTRONICS PRIVATE LIMITED,"IN, India, Delhi, New Delhi, 110001, Tolstoy Marg, 1",IN,India,Delhi,New Delhi,110001,Tolstoy Marg,1
+251,Human Edge Management AG,"CH, Switzerland, Basel-City, Basel, 4059, Faidostrasse, 9",CH,Switzerland,Basel-City,Basel,4059,Faidostrasse,9
+258,IMIMOBILE EUROPE LIMITED,"GB, United Kingdom, England, London, EC1M 4BH, St. John's Lane, 5",GB,United Kingdom,England,London,EC1M 4BH,St. John's Lane,5
+259,INDEPENDENT MEDIA CORPORATION (PRIVATE) LIMITED.,"PK, Pakistan, Sindh, Karachi, 74400, I.I. Chundrigar Road",PK,Pakistan,Sindh,Karachi,74400,I.I. Chundrigar Road,
+260,INFINERA CORPORATION,"US, United States, California, San Jose, 95119, San Ignacio Avenue, 6373",US,United States,California,San Jose,95119,San Ignacio Avenue,6373
+262,INFOSYS LIMITED,"IN, India, Karnataka, Bengaluru, 560100, Hosur Road",IN,India,Karnataka,Bengaluru,560100,Hosur Road,
+264,inlumi ApS,"DK, Denmark, Capital Region Of Denmark, Ballerup Municipality, 2740, Mileparken, 22",DK,Denmark,Capital Region Of Denmark,Ballerup Municipality,2740,Mileparken,22
+265,INSIDER SECURITY PTE. LTD.,"SG, Singapore, Central, Singapore, 808038, Mimosa Crescent, 81",SG,Singapore,Central,Singapore,808038,Mimosa Crescent,81
+266,INTEGRITY RISK INTERNATIONAL LLC,"US, United States, Virginia, Reston, 20191, Commerce Park Drive, 11440",US,United States,Virginia,Reston,20191,Commerce Park Drive,11440
+267,Intouch Insight Inc.,"CA, Canada, Ontario, Ottawa, K2K 3H4, March Road, 400",CA,Canada,Ontario,Ottawa,K2K 3H4,March Road,400
+268,Intrum Debt Finance AG,"CH, Switzerland, Zug, Zoug, 6300, Industriestrasse, 13c",CH,Switzerland,Zug,Zoug,6300,Industriestrasse,13c
+274,ISS FACILITY SERVICES AS,"NO, Norway, Oslo, Oslo, 195, Smeltedigelen, 1",NO,Norway,Oslo,Oslo,195,Smeltedigelen,1
+283,JOHNSON CONTROLS DENMARK APS,"DK, Denmark, Central Denmark Region, Aarhus, 8270, Christian X's Vej, 201",DK,Denmark,Central Denmark Region,Aarhus,8270,Christian X's Vej,201
+285,Kahoot! Denmark ApS,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1620, Vesterbrogade, 1L",DK,Denmark,Capital Region Of Denmark,Copenhagen,1620,Vesterbrogade,1L
+286,KAMTOWER DANMARK A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1421, 3, 3",DK,Denmark,Capital Region Of Denmark,Copenhagen,1421,3,3
+291,KINLY HOLDING AS,"NO, Norway, Rogaland, Stavanger, 4033, Kanalsletta, 3",NO,Norway,Rogaland,Stavanger,4033,Kanalsletta,3
+297,KOLEGRUPPEN OST ApS,"DK, Denmark, Capital Region Of Denmark, Ishøj Municipality, 2635, Broenge, 2",DK,Denmark,Capital Region Of Denmark,Ishøj Municipality,2635,Broenge,2
+299,KORN FERRY (UK) LIMITED,"GB, United Kingdom, England, London, SW1Y 6QB, Ryder Street, Ryder Court, 14",GB,United Kingdom,England,London,SW1Y 6QB,Ryder Street,"Ryder Court, 14"
+301,KROLL ASSOCIATES U.K. LIMITED,"GB, United Kingdom, England, London, SE1 9SG, London Bridge Street, The Shard, 32",GB,United Kingdom,England,London,SE1 9SG,London Bridge Street,"The Shard, 32"
+306,LEOCH BATTERY PTE. LTD.,"SG, Singapore, Central, Singapore, 169608, Hospital Crescent, 1",SG,Singapore,Central,Singapore,169608,Hospital Crescent,1
+308,LINKEDIN SINGAPORE PTE. LTD.,"SG, Singapore, Central, Singapore, 189767, Beach Road, 38",SG,Singapore,Central,Singapore,189767,Beach Road,38
+303,LOXYSOFT AS,"NO, Norway, Oslo, Oslo, 694, Olaf Helsets Vei, 6",NO,Norway,Oslo,Oslo,694,Olaf Helsets Vei,6
+312,MAKIO ApS,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1127, Hauser Plads, 32",DK,Denmark,Capital Region Of Denmark,Copenhagen,1127,Hauser Plads,32
+313,Manpower Student AB,"SE, Sweden, Stockholm County, Solna, 169 37, Evenemangsgatan, 21",SE,Sweden,Stockholm County,Solna,169 37,Evenemangsgatan,21
+36,MASON SITE FINDER LIMITED,"GB, United Kingdom, England, Salford, M5 3EF, Exchange Quay, 5",GB,United Kingdom,England,Salford,M5 3EF,Exchange Quay,5
+319,Maven Wireless Sweden AB,"SE, Sweden, Stockholm County, Stockholms Kommun, 164 40, Torshamnsgatan, 39",SE,Sweden,Stockholm County,Stockholms Kommun,164 40,Torshamnsgatan,39
+320,MAVENIR SYSTEMS AB,"SE, Sweden, Stockholm County, Solna, 169 41, Garvis Carlssons Gata, 1 41",SE,Sweden,Stockholm County,Solna,169 41,Garvis Carlssons Gata,1 41
+325,MEISEL EIENDOM AS,"NO, Norway, Viken, Lier, 3414, Husebysletta, 39",NO,Norway,Viken,Lier,3414,Husebysletta,39
+329,MICROSOFT REGIONAL SALES PTE. LTD.,"SG, Singapore, Central, Singapore, 48624, Raffles Place, 80",SG,Singapore,Central,Singapore,48624,Raffles Place,80
+332,"MIXPANEL, INC.","US, United States, California, San Francisco, 94111, Front Street",US,United States,California,San Francisco,94111,Front Street,
+335,"MOBILEUM, INC.","US, United States, California, Cupertino, 95014, Stevens Creek Boulevard, 20813",US,United States,California,Cupertino,95014,Stevens Creek Boulevard,20813
+339,NAGARRO AS,"NO, Norway, Oslo, Oslo, 153, Kongens Gate, 14",NO,Norway,Oslo,Oslo,153,Kongens Gate,14
+346,NERAS DIREKTE AS,"NO, Norway, Viken, Drammen, 3015, Ole Steens Gate, 10",NO,Norway,Viken,Drammen,3015,Ole Steens Gate,10
+347,Nestor Cables Oy,"FI, Finland, North Ostrobothnia, Oulu, 90620, Mittarikuja, 5",FI,Finland,North Ostrobothnia,Oulu,90620,Mittarikuja,5
+348,NET ONE ASIA PTE. LTD.,"SG, Singapore, Central, Singapore, 369546, Irving Place, 1",SG,Singapore,Central,Singapore,369546,Irving Place,1
+351,New Skies Satellites B.V.,"NL, Netherlands, South Holland, The Hague, 2517 KR, Rooseveltplantsoen, 4",NL,Netherlands,South Holland,The Hague,2517 KR,Rooseveltplantsoen,4
+352,NEWS PUBLICATIONS (PRIVATE) LIMITED,"PK, Pakistan, Sindh, Karachi, 72500, I.I. Chundrigar Road",PK,Pakistan,Sindh,Karachi,72500,I.I. Chundrigar Road,
+353,NEXCOM A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1260, Bredgade, 23B",DK,Denmark,Capital Region Of Denmark,Copenhagen,1260,Bredgade,23B
+361,NORDIX DATA AS,"NO, Norway, Troms Og Finnmark, Tromsø, 9019, Sykehusvegen, 23",NO,Norway,Troms Og Finnmark,Tromsø,9019,Sykehusvegen,23
+363,NORWEGIAN AIR SHUTTLE AS (PS),"NO, Norway, Viken, Ullensaker, 2060, Fridtjof Nansens Veg",NO,Norway,Viken,Ullensaker,2060,Fridtjof Nansens Veg,
+364,NOVATARIS A/S,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1051, Nyhavn, 43",DK,Denmark,Capital Region Of Denmark,Copenhagen,1051,Nyhavn,43
+366,NTT ASIA PACIFIC HOLDINGS PTE. LIMITED,"SG, Singapore, Central, Singapore, 339509, Kallang Avenue, 8",SG,Singapore,Central,Singapore,339509,Kallang Avenue,8
+331,NW GRUPPEN A/S,"DK, Denmark, Central Denmark Region, Hedensted, 8722, Snedkervej, 5",DK,Denmark,Central Denmark Region,Hedensted,8722,Snedkervej,5
+255,OBERTHUR TECHNOLOGIES NORWAY AS,"NO, Norway, Rogaland, Stavanger, 4034, Godesetdalen, 10",NO,Norway,Rogaland,Stavanger,4034,Godesetdalen,10
+373,Omd (M) Sdn. Bhd.,"MY, Malaysia, Selangor, Petaling Jaya, 47400, Jalan SS 21/60, 21/37",MY,Malaysia,Selangor,Petaling Jaya,47400,Jalan SS 21/60,21/37
+376,OMEGA EXIM LIMITED,"BD, Bangladesh, Dhaka Division, Dhaka Metropolitan, 1215, Kawran Bazar FDC Road, 8",BD,Bangladesh,Dhaka Division,Dhaka Metropolitan,1215,Kawran Bazar FDC Road,8
+380,ONETRUST TECHNOLOGY LIMITED,"GB, United Kingdom, England, London, EC1M 4JN, St. John Street, 82",GB,United Kingdom,England,London,EC1M 4JN,St. John Street,82
+386,Orbis Oy,"FI, Finland, Uusimaa, Vantaa, 1610, Vanha Kaarelantie, 9",FI,Finland,Uusimaa,Vantaa,1610,Vanha Kaarelantie,9
+388,"ORRICK, HERRINGTON & SUTCLIFFE (UK) LLP","GB, United Kingdom, England, London, EC2V 6DN, Cheapside, 107",GB,United Kingdom,England,London,EC2V 6DN,Cheapside,107
+392,PARENT AND FAMILY CONSULTING LIMITED,"GB, United Kingdom, England, London, N1 9PF, White Lion Street, 95",GB,United Kingdom,England,London,N1 9PF,White Lion Street,95
+393,PELATRO LIMITED,"GB, United Kingdom, England, London, SE26 4NG, Mount Gardens, Oak House",GB,United Kingdom,England,London,SE26 4NG,Mount Gardens,Oak House
+399,"PLURALSIGHT, LLC","US, United States, Utah, Draper, 84020, Future Way, 42",US,United States,Utah,Draper,84020,Future Way,42
+400,PM ENERGI A/S,"DK, Denmark, North Denmark Region, Brønderslev, 9700, Østergade, 134",DK,Denmark,North Denmark Region,Brønderslev,9700,Østergade,134
+402,POSTEN BRING AS,"NO, Norway, Oslo, Oslo, 185, Biskop Gunnerus’ Gate, 14A",NO,Norway,Oslo,Oslo,185,Biskop Gunnerus’ Gate,14A
+404,PostNord Stralfors AB,"SE, Sweden, Kronoberg County, Ljungby, 341 33, Helsingborgsvägen, 20",SE,Sweden,Kronoberg County,Ljungby,341 33,Helsingborgsvägen,20
+416,QUESTBACK AS,"NO, Norway, Oslo, Oslo, 366, Bogstadveien, 54",NO,Norway,Oslo,Oslo,366,Bogstadveien,54
+419,RAPID7 INTERNATIONAL LIMITED,"GB, United Kingdom, England, London, EC4R 3TT, Swan Lane, Riverbank House, 2",GB,United Kingdom,England,London,EC4R 3TT,Swan Lane,"Riverbank House, 2"
+420,Red Hat Asia Pacific Pte Ltd,"SG, Singapore, Central, Singapore, 68898, Robinson Road, 80",SG,Singapore,Central,Singapore,68898,Robinson Road,80
+427,Rhenus Warehousing Solutions Denmark A/S,"DK, Denmark, Central Denmark Region, Horsens, 8700, Egeskovvej, 15",DK,Denmark,Central Denmark Region,Horsens,8700,Egeskovvej,15
+428,RITTAL A/S,"DK, Denmark, Capital Region Of Denmark, Vallensbæk Municipality, 2665, Delta Park, 37",DK,Denmark,Capital Region Of Denmark,Vallensbæk Municipality,2665,Delta Park,37
+429,RTTD LTD,"GB, United Kingdom, England, London, W1B 3HH, Regent Street, 207",GB,United Kingdom,England,London,W1B 3HH,Regent Street,207
+431,SAGEMCOM BROADBAND SAS,"FR, France, Ile-de-France, Rueil-Malmaison, 92500, Route De L'Empereur, 250",FR,France,Ile-de-France,Rueil-Malmaison,92500,Route De L'Empereur,250
+433,SALESFORCE UK LIMITED,"GB, United Kingdom, England, London, EC2N 4AY, Bishopsgate, 110",GB,United Kingdom,England,London,EC2N 4AY,Bishopsgate,110
+434,SALESFORCE.COM SINGAPORE PTE. LTD.,"SG, Singapore, Central, Singapore, 38985, Temasek Boulevard, 5",SG,Singapore,Central,Singapore,38985,Temasek Boulevard,5
+435,Salling Group Forsikring A/S,"DK, Denmark, Central Denmark Region, Aarhus Municipality, 8220, Rosbjergvej, 33",DK,Denmark,Central Denmark Region,Aarhus Municipality,8220,Rosbjergvej,33
+436,Saluran Cekap (M) Sdn. Bhd.,"MY, Malaysia, Selangor, Ampang Jaya Municipal Council, 68000, Medan Bukit Indah 3, 3",MY,Malaysia,Selangor,Ampang Jaya Municipal Council,68000,Medan Bukit Indah 3,3
+310,SCANOPTIK A/S,"DK, Denmark, North Denmark Region, Aalborg, 9210, Indkildevej, 2A",DK,Denmark,North Denmark Region,Aalborg,9210,Indkildevej,2A
+444,ServiceNow Nederland B.V.,"NL, Netherlands, North Holland, Amsterdam, 1102 BR, Hoekenrode, 3",NL,Netherlands,North Holland,Amsterdam,1102 BR,Hoekenrode,3
+445,SFDC IRELAND LIMITED,"IE, Ireland, Leinster, Dublin, D06 K2F3, Belgrave Square North, 60",IE,Ireland,Leinster,Dublin,D06 K2F3,Belgrave Square North,60
+448,"Shenzhen Huaptec Co., Ltd","CN, China, Guangdong Province, Shenzhen, 518100, Hangcheng Boulevard",CN,China,Guangdong Province,Shenzhen,518100,Hangcheng Boulevard,
+451,SHIELDS ENVIRONMENTAL GROUP LTD,"GB, United Kingdom, England, South Ockendon, RM15 4YE, Kerry Avenue",GB,United Kingdom,England,South Ockendon,RM15 4YE,Kerry Avenue,
+452,"Shuangdeng Group Co., Ltd.","CN, China, Jiangsu, Taizhou, 225300, West Tonggang Road",CN,China,Jiangsu,Taizhou,225300,West Tonggang Road,
+454,Siae-microelettronica - S.p.a.,"IT, Italy, Lombardy, Cinisello Balsamo, 20092, Via Panfilo Castaldi, 8",IT,Italy,Lombardy,Cinisello Balsamo,20092,Via Panfilo Castaldi,8
+456,SIGNICAT AS,"NO, Norway, Trøndelag, Trondheim, 7042, Beddingen, 16",NO,Norway,Trøndelag,Trondheim,7042,Beddingen,16
+457,SILLEHOVED ApS,"DK, Denmark, Region Zealand, Odsherred Municipality, 4500, Algade, 42",DK,Denmark,Region Zealand,Odsherred Municipality,4500,Algade,42
+463,SMART TECHNOLOGIES (BD) LIMITED,"BD, Bangladesh, Dhaka Division, Dhaka, 1216, Begum Rokeya Sharani, 205/1/a",BD,Bangladesh,Dhaka Division,Dhaka,1216,Begum Rokeya Sharani,205/1/a
+467,SNOW AS,"NO, Norway, Viken, Bærum, 1369, Hammerstadveien, 1",NO,Norway,Viken,Bærum,1369,Hammerstadveien,1
+469,SOFTWAREONE NORWAY AS,"NO, Norway, Oslo, Oslo, 667, Brynsveien, 18E",NO,Norway,Oslo,Oslo,667,Brynsveien,18E
+470,SOFTWAREONE PTE. LTD.,"SG, Singapore, Central, Singapore, 189720, Beach Road, 150",SG,Singapore,Central,Singapore,189720,Beach Road,150
+471,SONY MOBILE COMMUNICATIONS AB,"SE, Sweden, Skåne County, Lund, 223 62, Mobilvägen, 4",SE,Sweden,Skåne County,Lund,223 62,Mobilvägen,4
+472,South Pole Sweden AB,"SE, Sweden, Stockholm County, Stockholm, 111 43, Kungsgatan, 8",SE,Sweden,Stockholm County,Stockholm,111 43,Kungsgatan,8
+477,SQUARETRADE LIMITED,"GB, United Kingdom, England, London, W1F 9BS, Golden Square",GB,United Kingdom,England,London,W1F 9BS,Golden Square,
+479,STARSEED TECHNOLOGIES (S) PTE. LTD.,"SG, Singapore, Southeast, Geylang, 408564, Ubi Crescent, 10",SG,Singapore,Southeast,Geylang,408564,Ubi Crescent,10
+483,SUBEX (UK) LIMITED,"GB, United Kingdom, England, Harrow, HA1 1JU, St. Anns Road, Rama Apartments, 17",GB,United Kingdom,England,Harrow,HA1 1JU,St. Anns Road,"Rama Apartments, 17"
+486,Syarikat Takaful Malaysia Keluarga Berhad,"MY, Malaysia, Kuala Lumpur, Kuala Lumpur, 50000, Jalan Sultan Sulaiman",MY,Malaysia,Kuala Lumpur,Kuala Lumpur,50000,Jalan Sultan Sulaiman,
+487,"SYNIVERSE COMMUNICATIONS, LLC","US, United States, Florida, Tampa, 33647, Highwoods Preserve Parkway, 8125",US,United States,Florida,Tampa,33647,Highwoods Preserve Parkway,8125
+491,TALEND SINGAPORE PTE. LTD.,"SG, Singapore, Central, Singapore, 39190, Temasek Avenue, 3",SG,Singapore,Central,Singapore,39190,Temasek Avenue,3
+492,Talend Sweden AB,"SE, Sweden, Stockholm County, Stockholm, 111 57, Sergels Torg, 12",SE,Sweden,Stockholm County,Stockholm,111 57,Sergels Torg,12
+493,Talentech ApS,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1123, Gothersgade, 14",DK,Denmark,Capital Region Of Denmark,Copenhagen,1123,Gothersgade,14
+496,TATA COMMUNICATIONS INTERNATIONAL PTE. LTD.,"SG, Singapore, Southeast, Singapore, 539775, Tai Seng Street, 18",SG,Singapore,Southeast,Singapore,539775,Tai Seng Street,18
+497,"TATA CONSULTANCY SERVICES LIMITED, FILIAL AF TATA CONSULTANCY SERVICES LTD.,INDIEN","DK, Denmark, Capital Region Of Denmark, Copenhagen, 1560, Kalvebod Brygge, 45",DK,Denmark,Capital Region Of Denmark,Copenhagen,1560,Kalvebod Brygge,45
+500,TD SYNNEX Denmark ApS,"DK, Denmark, Central Denmark Region, Viborg Municipality, 9632, Hovedvejen, 1",DK,Denmark,Central Denmark Region,Viborg Municipality,9632,Hovedvejen,1
+501,TEALIUM INC.,"US, United States, California, San Diego, 92121, Torreyana Road, 11095",US,United States,California,San Diego,92121,Torreyana Road,11095
+505,Tecnotree Oyj,"FI, Finland, Uusimaa, Espoo, 2150, Tekniikantie, 14",FI,Finland,Uusimaa,Espoo,2150,Tekniikantie,14
+512,TELENOR D.O.O. BEOGRAD,"RS, Serbia, City Of Belgrade, Belgrade, 11070, Омладинских Бригада, 90",RS,Serbia,City Of Belgrade,Belgrade,11070,Омладинских Бригада,90
+531,Thailife Insurance Public Company Limited,"TH, Thailand, Bangkok, Bangkok, 10400, Ratchadaphisek Road, 1",TH,Thailand,Bangkok,Bangkok,10400,Ratchadaphisek Road,1
+537,TINEX GROUP AS,"NO, Norway, Oslo, Oslo, 668, Verkseier Furulunds Vei, 1",NO,Norway,Oslo,Oslo,668,Verkseier Furulunds Vei,1
+539,Tongyu Communication Inc.,"CN, China, Guangdong Province, Guzhen, 528421, Caosan Gongye Avenue Middle East 2nd Road",CN,China,Guangdong Province,Guzhen,528421,Caosan Gongye Avenue Middle East 2nd Road,
+540,Tp Link International Ltd.,"HK, Hong Kong, Hong Kong, Kowloon, 0, Science Museum Road, 9",HK,Hong Kong,Hong Kong,Kowloon,0,Science Museum Road,9
+550,TUTELA TECHNOLOGIES LTD.,"CA, Canada, British Columbia, Victoria, V8W 1H8, Fort Street, 838",CA,Canada,British Columbia,Victoria,V8W 1H8,Fort Street,838
+551,TXO SYSTEMS LTD,"GB, United Kingdom, Wales, Chepstow, NP16 6UP, Newhouse Farm Industrial Estate, Unit 3",GB,United Kingdom,Wales,Chepstow,NP16 6UP,Newhouse Farm Industrial Estate,Unit 3
+556,UTEL AS,"NO, Norway, Agder, Grimstad, 4879, Jon Lilletuns Vei, 1",NO,Norway,Agder,Grimstad,4879,Jon Lilletuns Vei,1
+561,VERTIV (SINGAPORE) PTE. LTD.,"SG, Singapore, Southeast, Singapore, 556741, Lorong Chuan, 151",SG,Singapore,Southeast,Singapore,556741,Lorong Chuan,151
+560,Vertiv Energy Private Limited,"IN, India, Maharashtra, Thane, 400604, Wagle Circle",IN,India,Maharashtra,Thane,400604,Wagle Circle,
+565,VOXOGO ApS,"DK, Denmark, Capital Region Of Denmark, Copenhagen, 1306, Kronprinsessegade, 36",DK,Denmark,Capital Region Of Denmark,Copenhagen,1306,Kronprinsessegade,36
+566,WATCHDATA TECHNOLOGIES PTE LTD,"SG, Singapore, Central, Singapore, 49317, Collyer Quay, 11",SG,Singapore,Central,Singapore,49317,Collyer Quay,11
+568,Waystream AB,"SE, Sweden, Stockholm County, Stockholms Kommun, 164 21, Färögatan, 33",SE,Sweden,Stockholm County,Stockholms Kommun,164 21,Färögatan,33
+569,WIDEROE AS,"NO, Norway, Nordland, Bodø, 8003, Langstranda, 6",NO,Norway,Nordland,Bodø,8003,Langstranda,6
+571,WIPRO LIMITED,"IN, India, Karnataka, Doddakannelli, 560035, Sarjapura Road, 12, Doddakannelli Varthur Hobli, 83, Off Sarjapur Road, Kaikondrahalli",IN,India,Karnataka,Doddakannelli,560035,Sarjapura Road,"12, Doddakannelli Varthur Hobli, 83, Off Sarjapur Road, Kaikondrahalli"
+572,WIPRO LIMITED (SINGAPORE BRANCH),"SG, Singapore, Central, Singapore, 89837, Cantonment Road, 31",SG,Singapore,Central,Singapore,89837,Cantonment Road,31
+574,WOODLANDS TRANSPORT SOLUTIONS PTE. LTD.,"SG, Singapore, Southeast, Singapore, 408727, Ubi Road 1, 61",SG,Singapore,Southeast,Singapore,408727,Ubi Road 1,61
+575,WORKDAY LIMITED,"IE, Ireland, Leinster, Dublin, D07 RR82, May Lane",IE,Ireland,Leinster,Dublin,D07 RR82,May Lane,
+576,WTW REAL ESTATE SDN. BHD.,"MY, Malaysia, Kuala Lumpur, Kuala Lumpur, 57000, Bulatan Inovasi",MY,Malaysia,Kuala Lumpur,Kuala Lumpur,57000,Bulatan Inovasi,
+590,Z.T.E. CORPORATION BANGLADESH LTD.,"BD, Bangladesh, Dhaka Division, Dhaka, 1213, Kamal Ataturk Avenue, 28 & 30",BD,Bangladesh,Dhaka Division,Dhaka,1213,Kamal Ataturk Avenue,28 & 30
+584,ZENDATA ApS,"DK, Denmark, Capital Region Of Denmark, Ølstykke, 3650, Svalehøjvej, 30",DK,Denmark,Capital Region Of Denmark,Ølstykke,3650,Svalehøjvej,30
+586,ZIFF DAVIS IRELAND LIMITED,"IE, Ireland, Leinster, Dublin 2, D02 VK60, Sir John Rogerson's Quay",IE,Ireland,Leinster,Dublin 2,D02 VK60,Sir John Rogerson's Quay,
